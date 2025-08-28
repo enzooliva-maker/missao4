@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Metadados da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Título da aba do navegador -->
+    <title>Vitrine de Serviços Locais</title>
+
+    <!-- Conexão antecipada com o Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonte personalizada (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Ícones da biblioteca Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Estilo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Início do cabeçalho do site -->
+    <header>
+        <h1>Serviços na Sua Área</h1>
+        <p>Encontre os melhores profissionais perto de você.</p>
+    </header>
+    <!-- Fim do cabeçalho -->
+
+    <!-- Início do conteúdo principal -->
+    <main>
+
+        <!-- Seção de filtros e busca -->
+        <section id="filters-container">
+            <h2>Categorias</h2>
+
+            <!-- Caixa de pesquisa -->
+            <div id="search-container">
+                <div class="search-box">
+                    <!-- Ícone de lupa -->
+                    <i class="fa-solid fa-search"></i>
+
+                    <!-- Campo de input para pesquisa -->
+                    <input type="text" id="search-input" placeholder="Pesquisar serviços...">
+
+                    <!-- Botão para limpar a pesquisa -->
+                    <button id="clear-search" title="Limpar pesquisa">
+                        <i class="fa-solid fa-times"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Botões de filtro por categoria -->
+            <div id="filter-buttons">
+                <!-- Botão para exibir todos os serviços -->
+                <button class="filter-btn active" data-category="todos">
+                    <i class="fa-solid fa-border-all"></i> Todos
+                </button>
+
+                <!-- Botão para categoria Beleza -->
+                <button class="filter-btn" data-category="beleza">
+                    <i class="fa-solid fa-spa"></i> Beleza
+                </button>
+
+                <!-- Botão para categoria Manutenção -->
+                <button class="filter-btn" data-category="manutencao">
+                    <i class="fa-solid fa-screwdriver-wrench"></i> Manutenção
+                </button>
+
+                <!-- Botão para categoria Tecnologia -->
+                <button class="filter-btn" data-category="tecnologia">
+                    <i class="fa-solid fa-laptop-code"></i> Tecnologia
+                </button>
+
+                <!-- Botão para categoria Aulas -->
+                <button class="filter-btn" data-category="aulas">
+                    <i class="fa-solid fa-chalkboard-user"></i> Aulas
+                </button>
+            </div>
+        </section>
+        <!-- Fim da seção de filtros -->
+
+        <!-- Catálogo de serviços (cards ou listagem dinâmica) -->
+        <section id="services-catalog">
+        </section>
+        <!-- Fim do catálogo de serviços -->
+
+    </main>
+    <!-- Fim do conteúdo principal -->
+
+    <!-- Rodapé do site -->
+    <footer>
+        <p>&copy; 2025 Marketplace Local. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Script JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
